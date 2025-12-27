@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "auther_name": "Rafiul Hasan",
+    "auther_img": "https://i.ibb.co.com/yBx6CGGc/Gemini-Generated-Image-xbeownxbeownxbeo-1-1.jpg",
+    "blog_img": "https://i.ibb.co.com/xKKD3Yv1/Black-and-White-Modern-Business-Email-Signature.png",
+    "post_date": "2025-01-10",
+    "read_time": 5,
+    "blog_title": "Understanding React Hooks for Beginners",
+    "hashtage": ["#react", "#javascript", "#webdev"]
+  },
+  {
+    "id": 2,
+    "auther_name": "Sadia Rahman",
+    "auther_img": "https://i.ibb.co.com/j9K9DKQS/girl1.jpg",
+    "blog_img": "https://i.ibb.co.com/PZrKfVfr/2.png",
+    "post_date": "2025-01-12",
+    "read_time": 8,
+    "blog_title": "Top 10 Tips to Improve Your Coding Skills",
+    "hashtage": ["#coding", "#programming", "#career"]
+  },
+  {
+    "id": 3,
+    "auther_name": "Tanvir Ahmed",
+    "auther_img": "https://i.ibb.co.com/7Jf2f7Qd/boy1.png",
+    "blog_img": "https://i.ibb.co.com/3ypNFkj9/3.png",
+    "post_date": "2025-01-15",
+    "read_time": 6,
+    "blog_title": "A Complete Guide to JavaScript ES6",
+    "hashtage": ["#javascript", "#es6", "#frontend"]
+  },
+  {
+    "id": 4,
+    "auther_name": "Nusrat Jahan",
+    "auther_img": "https://i.ibb.co.com/tM7ffYhc/girl2.jpg",
+    "blog_img": "https://i.ibb.co.com/23TjCVVc/4.jpg",
+    "post_date": "2025-01-18",
+    "read_time": 4,
+    "blog_title": "Why UI/UX Design Matters in Modern Apps",
+    "hashtage": ["#uiux", "#design", "#apps"]
+  },
+  {
+    "id": 5,
+    "auther_name": "Mehedi Hasan",
+    "auther_img": "https://i.ibb.co.com/6J0PrPX5/boy2.jpg",
+    "blog_img": "https://i.ibb.co.com/C5qffChc/1.jpg",
+    "post_date": "2025-01-20",
+    "read_time": 7,
+    "blog_title": "Getting Started with MongoDB",
+    "hashtage": ["#mongodb", "#database", "#backend"]
+  }
+]
