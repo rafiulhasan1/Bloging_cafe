@@ -6,7 +6,7 @@ const Blog = ({blog,handleToClick,handleToTime}) => {
      //console.log(blog)
 
     const {auther_name,post_date,read_time,blog_title,auther_img,
-            blog_img,hashtage} = blog;
+            blog_img,hashtage,id} = blog;
 
     return (
         <div className='border-b-2 mb-10 ml-6'>
@@ -35,7 +35,7 @@ const Blog = ({blog,handleToClick,handleToTime}) => {
                 }
             </p>
             <p className='text-violet-900 m-7 underline'
-                onClick={() => handleToTime(read_time)}
+                onClick={() => handleToTime(read_time,id)}
             >Mark as read</p>
         </div>
     );
